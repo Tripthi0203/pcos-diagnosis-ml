@@ -2,9 +2,10 @@
 
 Predicting **polycystic ovary syndrome (PCOS)** from clinical and lifestyle data by comparing six machine learning models.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tripthi0203/pcos-diagnosis-ml/blob/main/pcos_diagnosis_models.ipynb)
+[Open In Colab](https://colab.research.google.com/github/Tripthi0203/pcos-diagnosis-ml/blob/main/pcos_diagnosis_models.ipynb)
 
 ## ✨ Highlights
+
 - 🏆 **Best model:** Logistic Regression
 - 🎯 **Test accuracy:** 90.8%
 - 🔍 **Recall:** 84.9% of PCOS cases in the test set were detected
@@ -21,6 +22,7 @@ Predicting **polycystic ovary syndrome (PCOS)** from clinical and lifestyle data
 | 📓 Environment | Jupyter Notebook, Google Colab |
 
 ## 🧠 Skills demonstrated
+
 - 🧹 Data cleaning and merging
 - 🔎 Exploratory data analysis and correlation study
 - ⚙️ Leakage-free preprocessing with pipelines (imputation and scaling)
@@ -28,9 +30,11 @@ Predicting **polycystic ovary syndrome (PCOS)** from clinical and lifestyle data
 - 📏 Model evaluation with precision, recall, F1, ROC-AUC and confusion matrices
 
 ## 🤖 Models used
+
 Logistic Regression · XGBoost Random Forest · Support Vector Machine · Random Forest · Decision Tree · K-Nearest Neighbours
 
 ## 📂 Data
+
 541 patient records from Kaggle, about 33% with PCOS.
 
 - `data/pcos_clinical_data.xlsx`: main dataset
@@ -71,7 +75,22 @@ xychart-beta
 
 Medals rank the models by F1 score.
 
+## 🔭 Future Scope & Project Extensions
+
+The current project establishes a machine learning baseline for PCOS prediction. It can be extended in several directions to improve model interpretability, robustness and practical applicability.
+
+- 🧠 **Explainable AI (XAI):** Integrate SHAP and LIME to identify and interpret the clinical and lifestyle features contributing to model predictions.
+- 🎯 **Feature selection and engineering:** Explore feature importance, feature selection techniques and additional derived clinical indicators to improve predictive performance.
+- ⚖️ **Class imbalance handling:** Experiment with SMOTE, undersampling and class-weight adjustments to improve the detection of PCOS cases.
+- 🤖 **Advanced model development:** Explore ensemble learning, stacking classifiers and more extensive hyperparameter optimization.
+- 🌍 **External validation:** Evaluate model performance on independent datasets representing diverse patient populations to assess generalizability.
+- 💻 **Interactive deployment:** Develop a web-based application using Streamlit or Flask to demonstrate model predictions through a user-friendly interface.
+- 📊 **Prediction interpretability:** Present prediction probabilities and influential features to make model outputs easier to understand.
+
+These extensions aim to move the project from comparative model experimentation towards a more interpretable, robust and research-oriented prediction framework.
+
 ## 🚀 How to run
+
 ```bash
 git clone https://github.com/Tripthi0203/pcos-diagnosis-ml.git
 cd pcos-diagnosis-ml
@@ -82,5 +101,6 @@ jupyter notebook pcos_diagnosis_models.ipynb
 In Colab, first upload both data files into a folder named `data`.
 
 ## ⚠️ Limitations
+
 - Small dataset from a single source, with no external validation.
 - A learning project, **not** a medical diagnostic tool.
